@@ -1,4 +1,4 @@
-![GitHub Banner](7600b898530cdd106f092bd6db250ca298ea8668c8a2f4276f4486a6f958856a.png)
+<img src="https://raw.githubusercontent.com/BigRez-str/BigRez-str/main/profile-banner.png" alt="Jacob Sunday, Technology Professional" width="100%">
 <div align="center">
 
 # Jacob Sunday

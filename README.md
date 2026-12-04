@@ -189,7 +189,3 @@ Second Class Upper Division (2:1), 2025
 
 </div>
 ---
-
-### 💡 My Philosophy
-
-*"Turning data into insights, technology into solutions, and innovation into impact."*
